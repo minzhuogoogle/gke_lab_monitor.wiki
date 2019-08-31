@@ -20,26 +20,26 @@ This script needs to import logging library. To install logging library, run:
 curl -OL https://raw.githubusercontent.com/minzhuogoogle/gke_lab_monitor/master/lab_mon.py
 
 # Usage 
-mzhuo@linux-ws:~$ ./lab_mon.py --help
-usage: lab_mon.py [-h] [-logger_name LOGGER_NAME] -project PROJECT
-                  [-user USER] [-logfilter LOGFILTER] [-window WINDOW]
-                  [-serviceacct SERVICEACCT] [-gclient]
+* mzhuo@linux-ws:~$ ./lab_mon.py --help
+* usage: lab_mon.py [-h] [-logger_name LOGGER_NAME] -project PROJECT
+*                   [-user USER] [-logfilter LOGFILTER] [-window WINDOW]
+*                   [-serviceacct SERVICEACCT] [-gclient]
 
-optional arguments:
-  -h, --help            show this help message and exit
-  -logger_name LOGGER_NAME, --logger_name LOGGER_NAME
-                        Log Name
-  -project PROJECT, --project PROJECT
-                        Project ID
-  -user USER, --user USER
-                        User Name
-  -logfilter LOGFILTER, --logfiler LOGFILTER
-                        log filter
-  -window WINDOW, --window WINDOW
-                        number of days to inspect logs
-  -serviceacct SERVICEACCT, --serviceacct SERVICEACCT
-                        Google Cloud service account
-  -gclient, --gclient   flag to use gclient to retrieve log or not
+* optional arguments:
+*   -h, --help            show this help message and exit
+*   -logger_name LOGGER_NAME, --logger_name LOGGER_NAME
+*                         Log Name
+*   -project PROJECT, --project PROJECT
+*                         Project ID
+*   -user USER, --user USER
+*                         User Name
+*   -logfilter LOGFILTER, --logfiler LOGFILTER
+*                         log filter
+*   -window WINDOW, --window WINDOW
+*                         number of days to inspect logs
+*   -serviceacct SERVICEACCT, --serviceacct SERVICEACCT
+*                         Google Cloud service account
+*   -gclient, --gclient   flag to use gclient to retrieve log or not
 
 
 # Sample
@@ -64,7 +64,7 @@ Created log entry.
 
 The log written can be found in GCP project console.
 
-![Image description] https://github.com/minzhuogoogle/gke_lab_monitor/blob/master/Screen%20Shot%202019-08-30%20at%2010.20.11%20PM.png
+![Image description] ![](https://github.com/minzhuogoogle/gke_lab_monitor/blob/master/Screen%20Shot%202019-08-30%20at%2010.20.11%20PM.png)
 
 # Env Preparation before running script
 The following steps was tested on "Linux linux-ws 4.15.0-1036-gcp #38-Ubuntu SMP Mon Jun 24 13:49:05 UTC 2019 x86_64 x86_64 x86_64 GNU/Linux".
