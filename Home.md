@@ -10,7 +10,7 @@ Upon finishing the script writes a one-line log to log "partner_activities_check
   - user
   - the duration of the windows
   - logName
-* Script supports customized filter. Use "-logfiler" to add more filters. 
+* Script supports customized filter. Use "-logfilter" to add more filters. 
 * Script supports gcloud authorization if "-serviceacct" is specified with the corresponding service account json file. 
 
 # Prerequisite
