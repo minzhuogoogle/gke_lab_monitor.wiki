@@ -44,7 +44,7 @@ curl -OL https://raw.githubusercontent.com/minzhuogoogle/gke_lab_monitor/master/
 *   -gclient, --gclient   flag to use gclient to retrieve log or not
 
 
-# Sample 1 using built-in filter
+# Sample 1: using built-in filter
 mzhuo@linux-ws:~$ ./lab_mon.py -logger_name  cloudaudit.googleapis.com%2Factivity -project  csp-gke-231805 -user  mzhuo@google.com -window 1 -serviceacct logger_reader.json
 gcloud auth activate-service-account --key-file=logger_reader.json
 Command issued is still running, please wait......
@@ -64,7 +64,7 @@ Command is finished.
 result: 
 Created log entry.
 
-# Sample 2 using customized filter in addition to build-in filter
+# Sample 2: using customized filter in addition to build-in filter
 ./lab_mon_gcp.py -logger_name  cloudaudit.googleapis.com%2Factivity -project  csp-gke-231805 -user  mzhuo@google.com -window 1  -logfilter 'protoPayload.methodName:v1.compute.projects.setCommonInstanceMetadata'
 
 Filter used to retrieve log: timestamp>="2019-08-29T00:00:00Z" AND logName:cloudaudit.googleapis.com%2Factivity AND protoPayload.authenticationInfo.principalEmail:mzhuo@google.com  AND protoPayload.methodName:v1.compute.projects.setCommonInstanceMetadata
