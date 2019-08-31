@@ -1,4 +1,6 @@
-Welcome to the gke_lab_monitor wiki!# Description
+Welcome to the gke_lab_monitor wiki!
+
+# Description
 This script checks stackdrive log with user-defined filter. 
 Upon finishing the script writes a one-line log to log "partner_activities_check" regarding how many logs found.
 
