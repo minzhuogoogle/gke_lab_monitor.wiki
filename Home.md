@@ -14,8 +14,9 @@ Upon finishing the script writes a one-line log to log "partner_activities_check
 * Script supports gcloud authorization if "-serviceacct" is specified with the corresponding service account json file. 
 
 # Prerequisite
-Before running the script make sure to install Google Cloud SDK, please refer to https://cloud.google.com/sdk/docs/quickstart-linux.
-This script needs to import logging library. Run "pip install google-cloud-logging" to  To install logging library.
+* Before running the script make sure to install Google Cloud SDK, please refer to https://cloud.google.com/sdk/docs/quickstart-linux.
+* This script needs to import logging library. Run "pip install google-cloud-logging" to  To install logging library.
+* Enable access to Cloud logging API on the machine where the script is running if "-gclient" mode is enabled.
            
 
 # Download script
