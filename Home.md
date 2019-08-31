@@ -75,9 +75,9 @@ The following steps was tested on "Linux linux-ws 4.15.0-1036-gcp #38-Ubuntu SMP
     * sudo apt install python  
  2. Install gcloud sdk:
     * curl -O https://dl.google.com/dl/cloudsdk/channels/rapid/downloads/google-cloud-sdk-260.0.0-linux-x86_64.tar.gz
-   * tar zxvf google-cloud-sdk-260.0.0-linux-x86_64.tar.gz google-cloud-sdk
-   * ./google-cloud-sdk/install.sh
-   * source .bashrc
+    * tar zxvf google-cloud-sdk-260.0.0-linux-x86_64.tar.gz google-cloud-sdk
+    * ./google-cloud-sdk/install.sh
+    * source .bashrc
  3. install pip:
     * sudo apt install python-pip
  4. install  google-cloud-logging:
