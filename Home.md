@@ -24,9 +24,9 @@ curl -OL https://raw.githubusercontent.com/minzhuogoogle/gke_lab_monitor/master/
 
 # Usage 
 * mzhuo@linux-ws:~$ ./lab_mon.py --help
-* usage: lab_mon.py [-h] [-logger_name LOGGER_NAME] -project PROJECT
-*                   [-user USER] [-logfilter LOGFILTER] [-window WINDOW]
-*                   [-serviceacct SERVICEACCT] [-gclient]
+ usage: lab_mon.py [-h] [-logger_name LOGGER_NAME] -project PROJECT
+                   [-user USER] [-logfilter LOGFILTER] [-window WINDOW]
+                   [-serviceacct SERVICEACCT] [-gclient] [-forever]
 
 * optional arguments:
 *   -h, --help            show this help message and exit
