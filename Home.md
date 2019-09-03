@@ -92,3 +92,67 @@ The following steps was tested on "Linux linux-ws 4.15.0-1036-gcp #38-Ubuntu SMP
     * sudo apt install python-pip
  4. install  google-cloud-logging:
     * pip install google-cloud-logging
+
+* Available log list:
+mzhuo@linux-ws:~$ gcloud logging logs list
+NAME
+projects/csp-gke-231805/logs/%2Fvar%2Flog%2Fgoogle_init.log
+projects/csp-gke-231805/logs/appengine.googleapis.com%2Frequest_log
+projects/csp-gke-231805/logs/appengine.googleapis.com%2Fvm.events
+projects/csp-gke-231805/logs/autoscaler
+projects/csp-gke-231805/logs/cloudaudit.googleapis.com%2Factivity
+projects/csp-gke-231805/logs/cloudaudit.googleapis.com%2Fdata_access
+projects/csp-gke-231805/logs/cloudaudit.googleapis.com%2Fsystem_event
+projects/csp-gke-231805/logs/compute.googleapis.com%2Factivity_log
+projects/csp-gke-231805/logs/container-runtime
+projects/csp-gke-231805/logs/container_runtime
+projects/csp-gke-231805/logs/coredns
+projects/csp-gke-231805/logs/dependencies
+projects/csp-gke-231805/logs/deployer
+projects/csp-gke-231805/logs/docker
+projects/csp-gke-231805/logs/eip_puppet_logs
+projects/csp-gke-231805/logs/etcd
+projects/csp-gke-231805/logs/etcd-empty-dir-cleanup
+projects/csp-gke-231805/logs/event-exporter
+projects/csp-gke-231805/logs/events
+projects/csp-gke-231805/logs/fluentd-gcp
+projects/csp-gke-231805/logs/fluentd-gcp-scaler
+projects/csp-gke-231805/logs/gitaly
+projects/csp-gke-231805/logs/gitlab-1-postgresql
+projects/csp-gke-231805/logs/glbc
+projects/csp-gke-231805/logs/heapster
+projects/csp-gke-231805/logs/heapster-nanny
+projects/csp-gke-231805/logs/kube-apiserver
+projects/csp-gke-231805/logs/kube-controller-manager
+projects/csp-gke-231805/logs/kube-proxy
+projects/csp-gke-231805/logs/kube-scheduler
+projects/csp-gke-231805/logs/kubectl
+projects/csp-gke-231805/logs/kubedns
+projects/csp-gke-231805/logs/kubelet
+projects/csp-gke-231805/logs/kubernetes-dashboard
+projects/csp-gke-231805/logs/manager
+projects/csp-gke-231805/logs/metadata-proxy
+projects/csp-gke-231805/logs/metrics
+projects/csp-gke-231805/logs/metrics-server
+projects/csp-gke-231805/logs/metrics-server-nanny
+projects/csp-gke-231805/logs/migrations
+projects/csp-gke-231805/logs/minio-mc
+projects/csp-gke-231805/logs/nginx-ingress-controller
+projects/csp-gke-231805/logs/node-journal
+projects/csp-gke-231805/logs/node-problem-detector
+projects/csp-gke-231805/logs/omgwtfssl
+projects/csp-gke-231805/logs/partner_activities_check
+projects/csp-gke-231805/logs/prom-to-sd
+projects/csp-gke-231805/logs/prometheus-to-sd
+projects/csp-gke-231805/logs/prometheus-to-sd-exporter
+projects/csp-gke-231805/logs/redis
+projects/csp-gke-231805/logs/shared-secrets
+projects/csp-gke-231805/logs/sidekiq
+projects/csp-gke-231805/logs/sst_df_gce_linux_systemd
+projects/csp-gke-231805/logs/stderr
+projects/csp-gke-231805/logs/stdout
+projects/csp-gke-231805/logs/syslog
+projects/csp-gke-231805/logs/task-runner
+projects/csp-gke-231805/logs/unicorn
+projects/csp-gke-231805/logs/varlog%2Fsystem
+mzhuo@linux-ws:~$ 
