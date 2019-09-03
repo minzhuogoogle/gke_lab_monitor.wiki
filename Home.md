@@ -30,20 +30,15 @@ curl -OL https://raw.githubusercontent.com/minzhuogoogle/gke_lab_monitor/master/
 
 * optional arguments:
 *   -h, --help            show this help message and exit
-*   -logger_name LOGGER_NAME, --logger_name LOGGER_NAME
-*                         Log Name
-*   -project PROJECT, --project PROJECT
-*                         Project ID
-*   -user USER, --user USER
-*                         User Name
-*   -logfilter LOGFILTER, --logfiler LOGFILTER
-*                         log filter
-*   -window WINDOW, --window WINDOW
-*                         number of days to inspect logs
-*   -serviceacct SERVICEACCT, --serviceacct SERVICEACCT
-*                         Google Cloud service account
+*   -logger_name LOGGER_NAME, --logger_name LOGGER_NAME log name
+*   -project PROJECT, --project PROJECT Project ID
+*   -user USER, --user USER User Name
+*   -logfilter LOGFILTER, --logfiler LOGFILTER log filter
+*   -window WINDOW, --window WINDOW number of days to inspect logs
+*   -serviceacct SERVICEACCT, --serviceacct SERVICEACCT Google Cloud service account
 *   -gclient, --gclient   flag to use gclient to retrieve log or not
-
+*   -forever, --forever   flag to run script forever or not, by default, it is set to False
+ 
 
 # Sample 1: using built-in filter
 mzhuo@linux-ws:~$ ./lab_mon.py -logger_name  cloudaudit.googleapis.com%2Factivity -project  csp-gke-231805 -user  mzhuo@google.com -window 1 -serviceacct logger_reader.json
