@@ -111,7 +111,8 @@ The following steps was tested on "Linux linux-ws 4.15.0-1036-gcp #38-Ubuntu SMP
  4. install  google-cloud-logging:
     * pip install google-cloud-logging
 
-* Available log list:
-Run "gcloud logging logs list" to get list of the available logs.
-
+# Note
 * By default script runs "gcloud logging" command to retrieve log and write log. To run "gcloud logging" permission to read/write log is required. 
+
+* Script can retrieve log using filter. One of default filter is logger_name. To check the list of logger_name, Run "gcloud logging logs list" to get list of the available logs.
+
