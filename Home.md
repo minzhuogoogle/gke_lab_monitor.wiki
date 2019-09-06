@@ -90,11 +90,7 @@ The log written can be found in GCP project console.
 
 # Method 2: startup script when creating vm
 when creating vm set startup-config as below:	
-#! /bin/bash
-sudo curl -OL https://raw.githubusercontent.com/minzhuogoogle/gke_lab_monitor/master/startup.sh
-sudo chmod +x startup.sh
-./startup.sh [project_id] [user_account] [time_window]
-
+![](https://github.com/minzhuogoogle/gke_lab_monitor/blob/master/startup-script-vm.png)
 
 
 # Env Preparation before running script
