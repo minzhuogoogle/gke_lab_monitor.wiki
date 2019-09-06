@@ -81,11 +81,21 @@ The log written can be found in GCP project console.
 
 
 # Set startup script on VM in project to run the script automatically
+# method 1: crontab 
   * ssh to vm in the project
   * run crontab -e
   * add "@reboot cd /home; sudo curl -OL https://raw.githubusercontent.com/minzhuogoogle/gke_lab_monitor/master/startup.sh; sudo chmod +x startup.sh; /home/startup.sh [project_id] [user_account] [time_window]"
   * reboot VM
   * After vm is up, run "ps -eaf|grep lab_mon" to verify script is running.   
+
+# Method 2: startup script when creating vm
+when creating vm set startup-config as below:	
+#! /bin/bash
+sudo curl -OL https://raw.githubusercontent.com/minzhuogoogle/gke_lab_monitor/master/startup.sh
+sudo chmod +x startup.sh
+./startup.sh [project_id] [user_account] [time_window]
+
+
 
 # Env Preparation before running script
 The following steps was tested on "Linux linux-ws 4.15.0-1036-gcp #38-Ubuntu SMP Mon Jun 24 13:49:05 UTC 2019 x86_64 x86_64 x86_64 GNU/Linux".
