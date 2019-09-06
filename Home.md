@@ -113,6 +113,9 @@ The following steps was tested on "Linux linux-ws 4.15.0-1036-gcp #38-Ubuntu SMP
 
 # Note
 * By default script runs "gcloud logging" command to retrieve log and write log. To run "gcloud logging" permission to read/write log is required. 
+When creating VM a pre-defined service account which has permission to read/write log can be used.
+* step 1. create service account with logging admin role.
+* step 2. create VM specified the service account.
 
 * Script can retrieve log using filter. One of default filter is logger_name. To check the list of logger_name, Run "gcloud logging logs list" to get list of the available logs.
 
