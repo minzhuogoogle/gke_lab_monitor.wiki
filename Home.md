@@ -81,7 +81,7 @@ The log written can be found in GCP project console.
 
 
 # Set startup script on VM in project to run the script automatically
-# method 1: crontab 
+# Method 1: crontab 
   * ssh to vm in the project
   * run crontab -e
   * add "@reboot cd /home; sudo curl -OL https://raw.githubusercontent.com/minzhuogoogle/gke_lab_monitor/master/startup.sh; sudo chmod +x startup.sh; /home/startup.sh [project_id] [user_account] [time_window]"
@@ -113,3 +113,5 @@ The following steps was tested on "Linux linux-ws 4.15.0-1036-gcp #38-Ubuntu SMP
 
 * Available log list:
 Run "gcloud logging logs list" to get list of the available logs.
+
+* By default script runs "gcloud logging" command to retrieve log and write log. To run "gcloud logging" permission to read/write log is required. 
